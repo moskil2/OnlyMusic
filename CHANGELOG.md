@@ -1,6 +1,10 @@
 # Changelog
 
 
+## v0.1.5 - 2026-12-23 (versionCode 16)
+- Shuffle and repeat are remembered: they stay as you left them after the app or the phone restarts.
+- Playing a track, Play all or Play (also picking a track in Android Auto) keeps shuffle as it is. Shuffle all still turns it on.
+
 ## v0.1.4 - 2026-11-13 (versionCode 15)
 - About: the Privacy policy tile now links to the full privacy policy on spotrobotics.app.
 
