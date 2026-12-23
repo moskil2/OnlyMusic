@@ -13,3 +13,13 @@ captures/
 keystore.properties
 *.jks
 *.keystore
+
+# Source code stays local only, never on GitHub
+/app/
+/gradle/
+build.gradle.kts
+settings.gradle.kts
+gradle.properties
+gradlew
+gradlew.bat
+proguard-rules.pro
